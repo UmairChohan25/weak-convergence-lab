@@ -1,0 +1,7 @@
+Distribution,Finite First Absolute Moment,Finite Second Moment,Finite Population W1,Finite Population W2,MMD Well-Defined,Kolmogorov Well-Defined,Bounded Lipschitz Well-Defined
+Gaussian,True,True,True,True,True,True,True
+Student-t (df=5),True,True,True,True,True,True,True
+Student-t (df=3),True,True,True,True,True,True,True
+Student-t (df=1.5),True,False,True,False,True,True,True
+Alpha-Stable (alpha=1.5),True,False,True,False,True,True,True
+Cauchy,False,False,False,False,True,True,True

@@ -1,0 +1,10 @@
+,KL,JS,TV,Hellinger,Kolmogorov,W2,W1,BL,MMD
+KL,True,True,True,True,True,False,False,True,True
+JS,False,True,True,True,True,False,False,True,True
+TV,False,True,True,True,True,False,False,True,True
+Hellinger,False,True,True,True,True,False,False,True,True
+Kolmogorov,False,False,False,False,True,False,False,True,True
+W2,False,False,False,False,False,True,True,True,True
+W1,False,False,False,False,False,False,True,True,True
+BL,False,False,False,False,False,False,False,True,True
+MMD,False,False,False,False,False,False,False,True,True

@@ -155,3 +155,4 @@ research into the limitations of Brownian-driven
 SDE models for stochastic gradient descent.
 
 ---
+| 04 | [Donsker's Invariance Principle](notebooks/04_donsker_invariance_principle.ipynb) | Completed |

@@ -1,0 +1,10 @@
+Measure,Bounded,Moment Requirement,Sample-Based Estimation,Primary Application
+Kolmogorov,Yes,No,Yes,Univariate CDF comparison
+Total Variation,Yes,No,Not directly,Event probability differences
+Hellinger,Yes,No,Not directly,Distributional overlap
+KL Divergence,No,No,Not directly,Relative entropy
+JS Divergence,Yes,No,Not directly,Bounded information discrepancy
+Wasserstein-1,No,First moment,Yes,Linear transportation cost
+Wasserstein-2,No,Second moment,Yes,Quadratic transportation cost
+Gaussian MMD,Yes,No,Yes,Kernel-based distribution comparison
+Bounded Lipschitz,Yes,No,Yes,Weak convergence
