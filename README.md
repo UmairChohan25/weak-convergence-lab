@@ -25,14 +25,17 @@ The project provides mathematical foundations for investigating the limitations 
 
 ## Research Notebooks
 
+## Research Notebooks
+
 | No. | Research Notebook | Status |
 |---|---|---|
 | 01 | [Classical Central Limit Theorem](notebooks/01_central_limit_theorem.ipynb) | Completed |
 | 02 | [Generalized Central Limit Theorem](notebooks/02_generalized_central_limit_theorem.ipynb) | Completed |
 | 03 | [Modes of Convergence](notebooks/03_modes_of_convergence.ipynb) | Completed |
 | 04 | [Donsker's Invariance Principle](notebooks/04_donsker_invariance_principle.ipynb) | Completed |
-| 05 | [Probability Metrics and Distributional Convergence](notebooks/05_probability_metrics.ipynb) | Completed |
-| 06 | Edgeworth Expansions | Planned |
+| 05 | [Probability Metrics](notebooks/05_probability_metrics.ipynb) | Completed |
+| 06 | [Edgeworth Expansions](notebooks/06_edgeworth_expansions.ipynb) | Completed |
+
 
 ---
 
@@ -383,25 +386,146 @@ The results demonstrate the limitations of individual probability metrics when c
 These findings provide mathematical foundations for investigating stochastic gradient dynamics and candidate Brownian and Lévy-driven stochastic differential equation approximations.
 
 ---
+## Experiment 06: Edgeworth Expansions and Higher-Order Gaussian Approximations
 
-## Experiment 06: Edgeworth Expansions
+This experiment investigates higher-order Gaussian
+approximations through cumulant analysis, Hermite
+polynomials, characteristic functions and
+Edgeworth expansions.
 
-**Status: Planned**
+It examines approximation accuracy, convergence
+rates, lattice effects, probability validity
+and limitations under heavy-tailed distributions.
 
-The final experiment will investigate higher-order corrections to Gaussian approximations.
+[View Research Notebook](notebooks/06_edgeworth_expansions.ipynb)
 
-### Planned Mathematical Methods
+### Mathematical Methods
 
 - Moment and cumulant generating functions
-- Cumulant expansions
-- Hermite polynomials
+- Standardized cumulants
+- Probabilists' Hermite polynomials
+- Gaussian-weighted polynomial orthogonality
 - First-order Edgeworth expansions
 - Second-order Edgeworth expansions
-- Skewness and kurtosis corrections
-- Higher-order Gaussian approximation errors
-- Lattice versus non-lattice distributions
-- Berry-Esseen bounds
-- Limitations under heavy-tailed distributions
+- Exact reference cumulative distributions
+- Log-log convergence regression
+- Lattice distribution analysis
+- Continuity correction
+- Negative density mass analysis
+- Characteristic function expansions
+- Non-analytic heavy-tail corrections
+- Monte Carlo uncertainty analysis
+
+### Continuous Distribution Convergence Rates
+
+| Distribution | Gaussian exponent | First-order exponent | Second-order exponent |
+|---|---:|---:|---:|
+| Uniform | 1.001886 | 1.001886 | 2.003421 |
+| Exponential | 0.500136 | 1.029466 | 1.549937 |
+| Gamma (shape=2) | 0.500069 | 1.020380 | 1.534834 |
+
+### Second-Order Approximation Improvements
+
+Results at sample size n = 1000:
+
+| Distribution | Gaussian error | Second-order error | Error reduction |
+|---|---:|---:|---:|
+| Uniform | 0.000028 | 7.90e-09 | 99.971309% |
+| Exponential | 0.004205 | 1.7744e-06 | 99.957807% |
+| Gamma (shape=2) | 0.002974 | 6.208e-07 | 99.979122% |
+
+### Heavy-Tailed Characteristic Function Results
+
+| Distribution | Approximation | Estimated exponent | Theoretical exponent |
+|---|---|---:|---:|
+| Student-t (df=3) | Gaussian | 0.491060 | 0.5 |
+| Student-t (df=5) | Gaussian | 0.948699 | 1.0 |
+| Student-t (df=5) | Second-order Edgeworth | 1.444099 | 1.5 |
+
+The heavy-tailed results measure characteristic
+function discrepancies rather than CDF errors.
+
+### Consolidated Numerical Results
+
+| Metric | Result |
+|---|---:|
+| Total convergence regressions | 18 |
+| Minimum R-squared | 0.999804 |
+| Maximum absolute exponent error | 0.055901 |
+
+These numerical results are consistent with
+the theoretical asymptotic predictions over
+the investigated sample-size ranges.
+
+### Higher-Order Approximation Errors
+
+![Edgeworth Approximation Errors](figures/ew_approximation_error_rates.png)
+
+### Heavy-Tailed Approximation Analysis
+
+![Heavy-Tailed CF Convergence](figures/ew_heavy_tail_cf_convergence.png)
+
+### Theoretical versus Numerical Convergence
+
+![Final Convergence Validation](figures/ew_final_convergence_validation.png)
+
+### Additional Visualizations
+
+- [Cumulant Comparison](figures/ew_cumulant_comparison.png)
+- [Cumulant Scaling](figures/ew_cumulant_scaling.png)
+- [Hermite Polynomials](figures/ew_hermite_polynomials.png)
+- [Hermite Orthogonality](figures/ew_hermite_orthogonality.png)
+- [CDF Approximations](figures/ew_cdf_approximations.png)
+- [Exponent Stability](figures/ew_exponent_stability.png)
+- [Lattice Error Comparison](figures/ew_lattice_error_comparison.png)
+- [Lattice CDF Comparison](figures/ew_lattice_cdf_comparison.png)
+- [Negative Density Regions](figures/ew_negative_density_regions.png)
+- [Negative Density Mass](figures/ew_negative_mass_decay.png)
+- [Heavy-Tail Moment Classification](figures/ew_heavy_tail_moment_classification.png)
+- [Monte Carlo Uncertainty](figures/ew_heavy_tail_mc_uncertainty.png)
+
+### Key Mathematical Findings
+
+- Symmetry eliminates leading skewness corrections
+  when the relevant moments exist.
+- Higher-order Edgeworth corrections improve
+  asymptotic approximation rates for the
+  selected continuous distributions.
+- Smooth approximations cannot overcome
+  lattice discontinuities.
+- Continuity corrections can improve lattice
+  approximation rates but do not constitute
+  complete higher-order lattice expansions.
+- Truncated Edgeworth approximations may fail
+  to define valid probability distributions.
+- Finite variance does not guarantee the
+  existence of higher-order cumulants.
+- Higher-order corrections do not necessarily
+  improve accuracy at every finite sample size.
+- Monte Carlo estimation uncertainty can
+  dominate theoretical approximation errors.
+
+### Research Relevance
+
+The experiment provides mathematical and
+computational foundations for investigating
+finite-sample deviations from Gaussianity.
+
+It highlights the importance of moment
+conditions, distributional regularity and
+statistical estimation uncertainty when
+assessing stochastic approximations.
+
+These findings are relevant to the mathematical
+investigation of Brownian and non-Gaussian
+models for stochastic gradient dynamics.
+
+However, the experiments concern controlled
+probability distributions and do not directly
+establish the validity of any neural network
+gradient noise model.
+
+
 
 ---
 
@@ -447,7 +571,8 @@ weak-convergence-lab/
 │   ├── 02_generalized_central_limit_theorem.ipynb
 │   ├── 03_modes_of_convergence.ipynb
 │   ├── 04_donsker_invariance_principle.ipynb
-│   └── 05_probability_metrics.ipynb
+│   ├── 05_probability_metrics.ipynb
+│   └── 06_edgeworth_expansions.ipynb
 ├── figures/
 ├── results/
 ├── requirements.txt
@@ -455,6 +580,7 @@ weak-convergence-lab/
 ├── LICENSE
 └── .gitignore
 ```
+
 
 ## Installation
 
@@ -546,11 +672,22 @@ The project incorporates:
 
 ### Higher-Order Approximations
 
-- [ ] Edgeworth expansions
-- [ ] Cumulant analysis
-- [ ] Hermite polynomials
-- [ ] Higher-order Gaussian approximations
-- [ ] Approximation error analysis
+- [x] Moments and cumulants
+- [x] Cumulant scaling analysis
+- [x] Hermite polynomials
+- [x] Hermite orthogonality
+- [x] First-order Edgeworth expansions
+- [x] Second-order Edgeworth expansions
+- [x] Exact reference distribution analysis
+- [x] Approximation error analysis
+- [x] Convergence exponent estimation
+- [x] Regression stability analysis
+- [x] Lattice distribution analysis
+- [x] Continuity correction
+- [x] Probability validity analysis
+- [x] Heavy-tailed distribution limitations
+- [x] Monte Carlo uncertainty analysis
+
 
 ## Limitations
 
@@ -592,9 +729,26 @@ The project incorporates:
 
 ## Research Status
 
-Ongoing independent computational investigation of established mathematical results in probability theory, stochastic processes and scientific computing.
+**Status: Completed (Version 1.0)**
 
-Five research notebooks have been developed. The final notebook on higher-order Gaussian approximations is planned.
+Independent computational investigation of
+established mathematical results in probability
+theory, stochastic processes, asymptotic
+analysis and scientific computing.
+
+The repository contains six interconnected
+research notebooks, numerical experiments,
+mathematical derivations, scientific figures
+and reproducible experimental results.
+
+The project provides foundations for further
+research in numerical stochastic differential
+equations, stochastic optimization and
+mathematical machine learning.
+
+Future extensions will be developed in
+separate research repositories.
+
 
 ## Author
 

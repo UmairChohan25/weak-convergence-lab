@@ -1,0 +1,9 @@
+Distribution,Gaussian Approximation,First-Order Edgeworth,Second-Order Edgeworth,Error Measure
+Gaussian,Exact,Exact,Exact,CDF
+Uniform,n^(-1),n^(-1),n^(-2),CDF
+Exponential,n^(-1/2),n^(-1),n^(-3/2),CDF
+Gamma (shape=2),n^(-1/2),n^(-1),n^(-3/2),CDF
+Bernoulli (uncorrected),n^(-1/2),n^(-1/2),n^(-1/2),CDF jump error
+Student-t (df=5),n^(-1),n^(-1),n^(-3/2),Characteristic function
+Student-t (df=3),n^(-1/2),Not justified,Not justified,Characteristic function
+Student-t (df=1.5),Classical CLT fails,Not applicable,Not applicable,Not applicable

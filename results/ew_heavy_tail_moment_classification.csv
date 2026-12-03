@@ -1,0 +1,7 @@
+Distribution,Finite First Absolute Moment,Finite Second Moment,Finite Third Absolute Moment,Finite Fourth Moment,Classical Gaussian CLT,Standard First-Order Conditions,Standard Second-Order Conditions
+Gaussian,True,True,True,True,True,True,True
+Student-t (df=5),True,True,True,True,True,True,True
+Student-t (df=3),True,True,False,False,True,False,False
+Student-t (df=1.5),True,False,False,False,False,False,False
+Alpha-Stable (alpha=1.5),True,False,False,False,False,False,False
+Cauchy,False,False,False,False,False,False,False
