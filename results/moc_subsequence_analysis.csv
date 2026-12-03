@@ -1,0 +1,4 @@
+Sequence,Number of Terms,Observed Events,Expected Events,Last Observed Event
+Original sequence,100000,10,12.090146129863431,62716
+Quadratic subsequence,316,2,1.6417745118147273,4
+Exponential subsequence,16,1,0.9999847412109375,4

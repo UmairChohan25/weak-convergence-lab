@@ -1,0 +1,10 @@
+Sequence,Almost Sure,Probability,Distribution,L1,L2
+Gaussian sample mean,True,True,True,True,True
+Typewriter sequence,False,True,True,True,True
+Rare-event X_n,True,True,True,False,False
+Rare-event Y_n,True,True,True,True,False
+Alternating Rademacher,False,False,True,False,False
+Shared Bernoulli (1/n),True,True,True,True,True
+Independent Bernoulli (1/n),False,True,True,True,True
+Independent Bernoulli (1/n²),True,True,True,True,True
+Exponential subsequence,True,True,True,True,True

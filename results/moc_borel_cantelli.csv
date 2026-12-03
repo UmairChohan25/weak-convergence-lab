@@ -1,0 +1,4 @@
+Sequence,Total Events,Last Observed Event
+Shared U (1/n),1,1
+Independent (1/n),10,62716
+Independent (1/n²),1,1
